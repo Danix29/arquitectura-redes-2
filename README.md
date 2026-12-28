@@ -5,7 +5,8 @@
 ![Cisco](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![UAH](https://img.shields.io/badge/UAH-GII-085041?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-1D9E75?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-5DCAA5?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -42,6 +43,24 @@ Advanced networking: dynamic routing protocols, network redundancy, traffic engi
 | P3 | BGP | eBGP peering between autonomous systems |
 | P4 | Network security | ACL design and NAT configuration |
 | P5 | Spanning Tree | RSTP and loop prevention in redundant topology |
+
+---
+
+
+## Reference topology overview
+
+```mermaid
+flowchart TB
+    ISP["ISP / WAN (BGP)"] --- R1["Core Router (OSPF Area 0)"]
+    R1 --- SW1["Distribution Switch (STP / VLANs)"]
+    R1 --- R2["Branch Router (OSPF / EIGRP)"]
+    SW1 --- V10["VLAN 10 · Users"]
+    SW1 --- V20["VLAN 20 · Servers"]
+    SW1 --- V30["VLAN 30 · Management"]
+    R2 --- ACL["Access-Lists / NAT"]
+```
+
+*Cisco Packet Tracer topology available in [`Ejercicio6.2.pkt`](Ejercicio6.2.pkt).*
 
 ---
 
