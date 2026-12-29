@@ -47,6 +47,12 @@ Advanced networking: dynamic routing protocols, network redundancy, traffic engi
 ---
 
 
+## Post-quantum impact on the network
+
+[PQC network impact](docs/pqc-network-impact.md): hybrid `ClientHello` versus path MTU and VPN tunnels, IKEv2 multiple key exchanges (RFC 9370) and TCP `IW10` with `ML-DSA` chains.
+
+---
+
 ## Reference topology overview
 
 ```mermaid
